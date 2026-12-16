@@ -1,0 +1,46 @@
+{
+  "name": "magpie-askgo",
+  "version": "0.1.0",
+  "description": "AskGo (askgo.co) provider for magpie — use an AskGo account's models through magpie / OpenCode",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "opencode-auth",
+    "provider",
+    "askgo"
+  ],
+  "license": "MIT",
+  "author": "lvchenhui",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dou820/magpie-askgo.git"
+  },
+  "homepage": "https://github.com/dou820/magpie-askgo#readme",
+  "bugs": {
+    "url": "https://github.com/dou820/magpie-askgo/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "magpie": {
+    "name": "AskGo",
+    "icon": "https://askgo.co/favicon.ico",
+    "summary": {
+      "en": "Unofficial AskGo (askgo.co) provider: sign in with an AskGo account (password, email/SMS code, or token), live chat models, streaming, points usage, and daily auto check-in.",
+      "zh": "非官方 AskGo（askgo.co）供应商插件：用 AskGo 账号（密码、邮箱/短信验证码或 token）登录，动态拉取聊天模型，支持流式对话、积分用量展示和每日自动签到。"
+    },
+    "maxConcurrency": 2
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
