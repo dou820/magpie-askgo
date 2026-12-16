@@ -8,13 +8,7 @@
 
 ## 安装
 
-从 npm 安装：
-
-```powershell
-magpie plugin add magpie-askgo
-```
-
-或直接从 GitHub 仓库添加：
+从 GitHub 仓库添加：
 
 ```powershell
 magpie plugin add github:dou820/magpie-askgo
