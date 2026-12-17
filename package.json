@@ -1,7 +1,7 @@
 {
   "name": "magpie-askgo",
-  "version": "0.1.0",
-  "description": "AskGo (askgo.co) provider for magpie — use an AskGo account's models through magpie / OpenCode",
+  "version": "0.1.1",
+  "description": "AskGo (askgo.co) provider plugin for magpie — use an AskGo account's models through magpie",
   "type": "module",
   "main": "./index.mjs",
   "exports": "./index.mjs",
@@ -12,10 +12,6 @@
   "keywords": [
     "magpie",
     "magpie-plugin",
-    "opencode",
-    "opencode-plugin",
-    "opencode-auth",
-    "provider",
     "askgo"
   ],
   "license": "MIT",
